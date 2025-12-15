@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SchoolMate</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+    <div class="logo">
+        <img id="logo-img" src="image/schoolmate-logo.png" alt="image">
+    </div>
+
+    <div class="candainer mt-4">
+        <div class="nav-bar">
+            <ul class="nav-bar-icon mt-3">
+                <li>
+                    <img id="men-icon" src="image/men icon.png" alt="image">
+                </li>
+
+                
+                <li>
+                    <button class="down-arrow" onclick="toggle()"> <svg id="down-arrow" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-chevron-down icon ms-3 mt-3" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+                    </svg></button>
+                </li>
+
+            </ul>
+            
+            <div id="nav-icon">
+                <ul>
+                    <li>
+                        <svg id="gap-icon" xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-columns-gap icon" viewBox="0 0 16 16">
+                            <path d="M6 1v3H1V1zM1 0a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1V1a1 1 0 0 0-1-1zm14 12v3h-5v-3zm-5-1a1 1 0 0 0-1 1v3a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1zM6 8v7H1V8zM1 7a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1zm14-6v7h-5V1zm-5-1a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1V1a1 1 0 0 0-1-1z"/>
+                        </svg>
+                    </li>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-infinity icon" viewBox="0 0 16 16">
+                            <path d="M5.68 5.792 7.345 7.75 5.681 9.708a2.75 2.75 0 1 1 0-3.916ZM8 6.978 6.416 5.113l-.014-.015a3.75 3.75 0 1 0 0 5.304l.014-.015L8 8.522l1.584 1.865.014.015a3.75 3.75 0 1 0 0-5.304l-.014.015zm.656.772 1.663-1.958a2.75 2.75 0 1 1 0 3.916z"/>
+                        </svg>
+                    </li>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-bus-front-fill icon" viewBox="0 0 16 16">
+                            <path d="M16 7a1 1 0 0 1-1 1v3.5c0 .818-.393 1.544-1 2v2a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5V14H5v1.5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1-.5-.5v-2a2.5 2.5 0 0 1-1-2V8a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1V2.64C1 1.452 1.845.408 3.064.268A44 44 0 0 1 8 0c2.1 0 3.792.136 4.936.268C14.155.408 15 1.452 15 2.64V4a1 1 0 0 1 1 1zM3.552 3.22A43 43 0 0 1 8 3c1.837 0 3.353.107 4.448.22a.5.5 0 0 0 .104-.994A44 44 0 0 0 8 2c-1.876 0-3.426.109-4.552.226a.5.5 0 1 0 .104.994M8 4c-1.876 0-3.426.109-4.552.226A.5.5 0 0 0 3 4.723v3.554a.5.5 0 0 0 .448.497C4.574 8.891 6.124 9 8 9s3.426-.109 4.552-.226A.5.5 0 0 0 13 8.277V4.723a.5.5 0 0 0-.448-.497A44 44 0 0 0 8 4m-3 7a1 1 0 1 0-2 0 1 1 0 0 0 2 0m8 0a1 1 0 1 0-2 0 1 1 0 0 0 2 0m-7 0a1 1 0 0 0 1 1h2a1 1 0 1 0 0-2H7a1 1 0 0 0-1 1"/>
+                        </svg>
+                    </li>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-credit-card icon" viewBox="0 0 16 16">
+                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v1h14V4a1 1 0 0 0-1-1zm13 4H1v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1z"/>
+                            <path d="M2 10a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"/>
+                        </svg>
+                    </li>
+                    
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-mortarboard-fill icon" viewBox="0 0 16 16">
+                            <path d="M8.211 2.047a.5.5 0 0 0-.422 0l-7.5 3.5a.5.5 0 0 0 .025.917l7.5 3a.5.5 0 0 0 .372 0L14 7.14V13a1 1 0 0 0-1 1v2h3v-2a1 1 0 0 0-1-1V6.739l.686-.275a.5.5 0 0 0 .025-.917z"/>
+                            <path d="M4.176 9.032a.5.5 0 0 0-.656.327l-.5 1.7a.5.5 0 0 0 .294.605l4.5 1.8a.5.5 0 0 0 .372 0l4.5-1.8a.5.5 0 0 0 .294-.605l-.5-1.7a.5.5 0 0 0-.656-.327L8 10.466z"/>
+                        </svg>
+                    </li>
+
+                    <hr>
+
+                    <h6>My Project</h6>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="currentColor" class="bi bi-plus-circle icon1" viewBox="0 0 16 16">
+                            <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14m0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16"/>
+                            <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4"/>
+                        </svg>
+                    </li>
+
+                    <hr>
+
+                    <h6>Manage</h6>
+                    
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-lock-fill icon" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M8 0a4 4 0 0 1 4 4v2.05a2.5 2.5 0 0 1 2 2.45v5a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 2 13.5v-5a2.5 2.5 0 0 1 2-2.45V4a4 4 0 0 1 4-4m0 1a3 3 0 0 0-3 3v2h6V4a3 3 0 0 0-3-3"/>
+                        </svg>
+                    </li>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-unlock2-fill icon" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M8 0c1.07 0 2.041.42 2.759 1.104l.14.14.062.08a.5.5 0 0 1-.71.675l-.076-.066-.216-.205A3 3 0 0 0 5 4v2h6.5A2.5 2.5 0 0 1 14 8.5v5a2.5 2.5 0 0 1-2.5 2.5h-7A2.5 2.5 0 0 1 2 13.5v-5a2.5 2.5 0 0 1 2-2.45V4a4 4 0 0 1 4-4"/>
+                        </svg>
+                    </li>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-people-fill icon" viewBox="0 0 16 16">
+                            <path d="M7 14s-1 0-1-1 1-4 5-4 5 3 5 4-1 1-1 1zm4-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6m-5.784 6A2.24 2.24 0 0 1 5 13c0-1.355.68-2.75 1.936-3.72A6.3 6.3 0 0 0 5 9c-4 0-5 3-5 4s1 1 1 1zM4.5 8a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/>
+                        </svg>
+                    </li>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-cloudy icon" viewBox="0 0 16 16">
+                            <path d="M13.405 8.527a5.001 5.001 0 0 0-9.499-1.004A3.5 3.5 0 1 0 3.5 14.5H13a3 3 0 0 0 .405-5.973M8.5 5.5a4 4 0 0 1 3.976 3.555.5.5 0 0 0 .5.445H13a2 2 0 0 1-.001 4H3.5a2.5 2.5 0 1 1 .605-4.926.5.5 0 0 0 .596-.329A4 4 0 0 1 8.5 5.5"/>
+                        </svg>
+                    </li>
+
+                    <br>
+                    <br>
+
+                    <li>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" fill="currentColor" class="bi bi-box-arrow-right icon" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M10 12.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5h8a.5.5 0 0 1 .5.5v2a.5.5 0 0 0 1 0v-2A1.5 1.5 0 0 0 9.5 2h-8A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h8a1.5 1.5 0 0 0 1.5-1.5v-2a.5.5 0 0 0-1 0z"/>
+                            <path fill-rule="evenodd" d="M15.854 8.354a.5.5 0 0 0 0-.708l-3-3a.5.5 0 0 0-.708.708L14.293 7.5H5.5a.5.5 0 0 0 0 1h8.793l-2.147 2.146a.5.5 0 0 0 .708.708z"/>
+                        </svg>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="main-candainer">
+            <div class="edit-icon mt-4 ms-3">
+                <svg xmlns="http://www.w3.org/2000/svg" width="35" height="35" fill="currentColor" class="bi bi-arrow-left-short" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M12 8a.5.5 0 0 1-.5.5H5.707l2.147 2.146a.5.5 0 0 1-.708.708l-3-3a.5.5 0 0 1 0-.708l3-3a.5.5 0 1 1 .708.708L5.707 7.5H11.5a.5.5 0 0 1 .5.5"/>
+                </svg>
+
+                <h4>View / Edit Concession Range</h4>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="mt-5">
+            <span class="green ms-4">Parent Cooncession - Community based</span>
+            <span class="ms-11">Edit <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" class="bi bi-pencil-square ms-1" viewBox="0 0 16 16">
+                <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+                <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5z"/>
+            </svg>
+            </div>
+
+        <div class="view-edit">
+            <div>
+                <table>
+                    <tbody>
+                <ul class="ul">
+                    <li>Staff Deisgnation / Staff Category</li>
+
+                    <li>Employment Status</li>
+
+                    <li>Working Status</li>
+                    
+                    <li>Staff Experience</li>
+
+                    <li>Staff Religion</li>
+                </ul>
+
+                <ul class="text-block">
+                    <li>Teahing staff / Teacher</li>
+
+                    <li>Permanent</li>
+
+                    <li>Active</li>
+
+                    <li>2 Years</li>
+
+                    <li>All Religion</li>
+                </ul>
+
+                <ul class="ul">
+                    <li>Staff Social Category</li>
+
+                    <li>Staff Annual Income</li>
+
+                    <li>Staff Maritel Status</li>
+
+                    <li>No.of Students Studying in Same School</li>
+
+                    <li>Student Grade</li>
+                </ul>
+
+                <ul class="text-block">
+                    <li>All Category</li>
+
+                    <li>0</li>
+
+                    <li>All Status</li>
+
+                    <li>0</li>
+
+                    <li>Prc KG/Grade 1/ GradeIII</li>
+                </ul>
+                </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="view-fee">
+        <button  onclick="myFun()"><h6 id="toggle-text">Hide Concession Fee Detiails
+            <svg id="down-arrow1" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-chevron-down icon ms-2" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+            </svg>
+        </h6></button>
+        </div>
+
+        <div class="school-fee1">
+        <h6 class="ms-4">Concession School Fee Detail</h6>
+
+        <div class="school-fee">
+            <h6 class="h6">Edit</h6>
+            <div class="bg-color" role="tablist" aria-label="Grades">
+                <h6 class="tab-btn active" data-tab="prekg" role="tab" aria-selected="=true">Pre KG</h6>
+                <h6 class="tab-btn" data-tab="grade1" role="tab" aria-selected="=true">Grade I</h6>
+                <h6 class="tab-btn" data-tab="grade3" role="tab" aria-selected="=true">Grade III</h6>
+            </div>
+
+            <div class="fee-warpper">
+
+                <div id="prekg" class="tab-content active" data-grade="prekg">
+
+            <div>
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+
+                    <li>Fee Amount</li>
+
+                    <li>Concession %</li>
+
+                    <li>Concession Amount</li>
+
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="20" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="1000" class="form-control int">
+                    </li>
+
+                    <li>₹ 4000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+
+                    <li>₹ 15000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="10" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="1500" class="form-control int">
+                    </li>
+
+                    <li>₹ 13500</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="NA" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="0" class="form-control int">
+                    </li>
+
+                    <li>₹ 5000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 2</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="5" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="750" class="form-control int">
+                    </li>
+
+                    <li>₹ 4250</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 3</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="5" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="750" class="form-control int">
+                    </li>
+
+                    <li>₹ 4250</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li></li>
+
+                    <li></li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="" class="form-control int">
+                    </li>
+
+                    <li></li>
+                </ul>
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+
+                    <li>Rs.31,500</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Grade I Table -->
+
+        <div id="grade1" class="tab-content" data-grade="grade1">
+            <div>
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+                    <li>Fee Amount</li>
+                    <li>Concession %</li>
+                    <li>Concession Amount</li>
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="15" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="900" class="form-control int"></li>
+                    <li>₹ 5100</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+                    <li>₹ 16000</li>
+                    <li class="percent-wrap"><input type="text" value="11" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="1600" class="form-control int"></li>
+                    <li>₹ 14400</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 6000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  2</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="300" class="form-control int"></li>
+                    <li>₹ 5700</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 3</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="300" class="form-control int"></li>
+                    <li>₹ 5700</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start"></li>
+                    <li></li>
+                    <li class="percent-wrap"><input type="text" value="" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="" class="form-control int"></li>
+                    <li></li>
+                </ul>
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+                    <li>Rs. 36,900</li>
+                </ul>
+
+                </div>
+                </div>
+
+                <!-- Grade III Table -->
+
+                <div id="grade3" class="tab-content" data-grade="grade3">
+                    <div>
+
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+                    <li>Fee Amount</li>
+                    <li>Concession %</li>
+                    <li>Concession Amount</li>
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="10" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="700" class="form-control int"></li>
+                    <li>₹ 6300</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+                    <li>₹ 18000</li>
+                    <li class="percent-wrap"><input type="text" value="10" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="1800" class="form-control int"></li>
+                    <li>₹ 16200</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 7000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  2</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="350" class="form-control int"></li>
+                    <li>₹ 6650</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  3</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 7000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start"></li>
+                    <li></li>
+                    <li class="percent-wrap"><input type="text" value="" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="" class="form-control int"></li>
+                    <li></li>
+                </ul>
+
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+                    <li>Rs. 43,150</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+        </div>
+        </div>
+
+
+
+        <div class="mt-5">
+            <span class="orange ms-4">Parent Cooncession - Community based</span>
+            <span class="ms-11">Edit <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" class="bi bi-pencil-square ms-1" viewBox="0 0 16 16">
+                <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+                <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5z"/>
+            </svg>
+            </div>
+
+        <div class="view-edit">
+            <div>
+                <table>
+                    <tbody>
+                <ul class="ul">
+                    <li>Staff Deisgnation / Staff Category</li>
+
+                    <li>Employment Status</li>
+
+                    <li>Working Status</li>
+                    
+                    <li>Staff Experience</li>
+
+                    <li>Staff Religion</li>
+                </ul>
+
+                <ul class="text-block">
+                    <li>Teahing staff / Teacher</li>
+
+                    <li>Permanent</li>
+
+                    <li>Active</li>
+
+                    <li>2 Years</li>
+
+                    <li>All Religion</li>
+                </ul>
+
+                <ul class="ul">
+                    <li>Staff Social Category</li>
+
+                    <li>Staff Annual Income</li>
+
+                    <li>Staff Maritel Status</li>
+
+                    <li>No.of Students Studying in Same School</li>
+
+                    <li>Student Grade</li>
+                </ul>
+
+                <ul class="text-block">
+                    <li>All Category</li>
+
+                    <li>0</li>
+
+                    <li>All Status</li>
+
+                    <li>0</li>
+
+                    <li>Prc KG/Grade 1/ GradeIII</li>
+                </ul>
+                </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="view-fee">
+        <button  onclick="myFun2()"><h6 id="toggle-text2">Hide Concession Fee Detiails
+            <svg id="down-arrow1" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-chevron-down icon ms-2" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+            </svg>
+        </h6></button>
+        </div>
+
+        <div class="school-fee2">
+        <h6 class="ms-4">Concession School Fee Detail</h6>
+
+        <div class="school-fee">
+            <h6 class="h6">Edit</h6>
+            <div class="bg-color-1" role="tablist" aria-label="Grades">
+                <h6 class="tab-btn1 active1" data-tab="s2-prekg1">Pre KG</h6>
+                <h6 class="tab-btn1" data-tab="s2-grade2">Grade I</h6>
+                <h6 class="tab-btn1" data-tab="s2-grade3">Grade III</h6>
+            </div>
+
+            <div class="fee-warpper">
+
+                <div id="s2-prekg1" class="tab-content1 active1" data-grade="prekg1">
+
+            <div>
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+
+                    <li>Fee Amount</li>
+
+                    <li>Concession %</li>
+
+                    <li>Concession Amount</li>
+
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="20" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="1000" class="form-control int">
+                    </li>
+
+                    <li>₹ 4000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+
+                    <li>₹ 15000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="10" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="1500" class="form-control int">
+                    </li>
+
+                    <li>₹ 13500</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="NA" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="0" class="form-control int">
+                    </li>
+
+                    <li>₹ 5000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 2</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="5" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="750" class="form-control int">
+                    </li>
+
+                    <li>₹ 4250</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 3</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="5" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="750" class="form-control int">
+                    </li>
+
+                    <li>₹ 4250</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li></li>
+
+                    <li></li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="" class="form-control int">
+                    </li>
+
+                    <li></li>
+                </ul>
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+
+                    <li>Rs.31,500</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Grade I Table -->
+
+        <div id="s2-grade2" class="tab-content1" data-grade="grade2">
+            <div>
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+                    <li>Fee Amount</li>
+                    <li>Concession %</li>
+                    <li>Concession Amount</li>
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="15" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="900" class="form-control int"></li>
+                    <li>₹ 5100</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+                    <li>₹ 16000</li>
+                    <li class="percent-wrap"><input type="text" value="11" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="1600" class="form-control int"></li>
+                    <li>₹ 14400</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 6000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  2</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="300" class="form-control int"></li>
+                    <li>₹ 5700</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 3</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="300" class="form-control int"></li>
+                    <li>₹ 5700</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start"></li>
+                    <li></li>
+                    <li class="percent-wrap"><input type="text" value="" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="" class="form-control int"></li>
+                    <li></li>
+                </ul>
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+                    <li>Rs. 36,900</li>
+                </ul>
+
+                </div>
+                </div>
+
+                <!-- Grade III Table -->
+
+                <div id="s2-grade3" class="tab-content1" data-grade="grade3">
+                    <div>
+
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+                    <li>Fee Amount</li>
+                    <li>Concession %</li>
+                    <li>Concession Amount</li>
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="10" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="700" class="form-control int"></li>
+                    <li>₹ 6300</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+                    <li>₹ 18000</li>
+                    <li class="percent-wrap"><input type="text" value="10" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="1800" class="form-control int"></li>
+                    <li>₹ 16200</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 7000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  2</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="350" class="form-control int"></li>
+                    <li>₹ 6650</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  3</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 7000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start"></li>
+                    <li></li>
+                    <li class="percent-wrap"><input type="text" value="" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="" class="form-control int"></li>
+                    <li></li>
+                </ul>
+
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+                    <li>Rs. 43,150</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+        </div>
+        </div>
+
+
+        <div class="mt-5">
+            <span class="violet ms-4">Parent Cooncession - Community based</span>
+            <span class="ms-11">Edit <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" class="bi bi-pencil-square ms-1" viewBox="0 0 16 16">
+                <path d="M15.502 1.94a.5.5 0 0 1 0 .706L14.459 3.69l-2-2L13.502.646a.5.5 0 0 1 .707 0l1.293 1.293zm-1.75 2.456-2-2L4.939 9.21a.5.5 0 0 0-.121.196l-.805 2.414a.25.25 0 0 0 .316.316l2.414-.805a.5.5 0 0 0 .196-.12l6.813-6.814z"/>
+                <path fill-rule="evenodd" d="M1 13.5A1.5 1.5 0 0 0 2.5 15h11a1.5 1.5 0 0 0 1.5-1.5v-6a.5.5 0 0 0-1 0v6a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5v-11a.5.5 0 0 1 .5-.5H9a.5.5 0 0 0 0-1H2.5A1.5 1.5 0 0 0 1 2.5z"/>
+            </svg>
+            </div>
+
+        <div class="view-edit">
+            <div>
+                <table>
+                    <tbody>
+                <ul class="ul">
+                    <li>Staff Deisgnation / Staff Category</li>
+
+                    <li>Employment Status</li>
+
+                    <li>Working Status</li>
+                    
+                    <li>Staff Experience</li>
+
+                    <li>Staff Religion</li>
+                </ul>
+
+                <ul class="text-block">
+                    <li>Teahing staff / Teacher</li>
+
+                    <li>Permanent</li>
+
+                    <li>Active</li>
+
+                    <li>2 Years</li>
+
+                    <li>All Religion</li>
+                </ul>
+
+                <ul class="ul">
+                    <li>Staff Social Category</li>
+
+                    <li>Staff Annual Income</li>
+
+                    <li>Staff Maritel Status</li>
+
+                    <li>No.of Students Studying in Same School</li>
+
+                    <li>Student Grade</li>
+                </ul>
+
+                <ul class="text-block">
+                    <li>All Category</li>
+
+                    <li>0</li>
+
+                    <li>All Status</li>
+
+                    <li>0</li>
+
+                    <li>Prc KG/Grade 1/ GradeIII</li>
+                </ul>
+                </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="view-fee">
+        <button  onclick="myFun3()"><h6 id="toggle-text3">Hide Concession Fee Detiails
+            <svg id="down-arrow1" xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-chevron-down icon ms-2" viewBox="0 0 16 16">
+                <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"/>
+            </svg>
+        </h6></button>
+        </div>
+
+        <div class="school-fee3">
+        <h6 class="ms-4">Concession School Fee Detail</h6>
+
+        <div class="school-fee">
+            <h6 class="h6">Edit</h6>
+
+            <div class="bg-color-2" role="tablist" aria-label="Grades">
+                <h6 class="tab-btn2 active2" data-tab="s3-prekg1">Pre KG</h6>
+                <h6 class="tab-btn2" data-tab="s3-grade2">Grade I</h6>
+                <h6 class="tab-btn2" data-tab="s3-grade3">Grade III</h6>
+            </div>
+
+            <div class="fee-warpper">
+
+                <div id="s3-prekg1" class="tab-content2 active2" data-grade="prekg1">
+
+            <div>
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+
+                    <li>Fee Amount</li>
+
+                    <li>Concession %</li>
+
+                    <li>Concession Amount</li>
+
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="20" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="1000" class="form-control int">
+                    </li>
+
+                    <li>₹ 4000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+
+                    <li>₹ 15000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="10" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="1500" class="form-control int">
+                    </li>
+
+                    <li>₹ 13500</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="NA" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="0" class="form-control int">
+                    </li>
+
+                    <li>₹ 5000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 2</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="5" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="750" class="form-control int">
+                    </li>
+
+                    <li>₹ 4250</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 3</li>
+
+                    <li>₹ 5000</li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="5" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="750" class="form-control int">
+                    </li>
+
+                    <li>₹ 4250</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li></li>
+
+                    <li></li>
+
+                    <li class="percent-wrap">
+                        <input type="text" value="" class="form-control int">
+                    </li>
+
+                    <li class="percent-wrap-1">
+                        <input type="text" value="" class="form-control int">
+                    </li>
+
+                    <li></li>
+                </ul>
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+
+                    <li>Rs.31,500</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Grade I Table -->
+
+        <div id="s3-grade2" class="tab-content2" data-grade="grade2">
+            <div>
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+                    <li>Fee Amount</li>
+                    <li>Concession %</li>
+                    <li>Concession Amount</li>
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="15" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="900" class="form-control int"></li>
+                    <li>₹ 5100</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+                    <li>₹ 16000</li>
+                    <li class="percent-wrap"><input type="text" value="11" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="1600" class="form-control int"></li>
+                    <li>₹ 14400</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 6000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  2</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="300" class="form-control int"></li>
+                    <li>₹ 5700</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 3</li>
+                    <li>₹ 6000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="300" class="form-control int"></li>
+                    <li>₹ 5700</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start"></li>
+                    <li></li>
+                    <li class="percent-wrap"><input type="text" value="" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="" class="form-control int"></li>
+                    <li></li>
+                </ul>
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+                    <li>Rs. 36,900</li>
+                </ul>
+
+                </div>
+                </div>
+
+                <!-- Grade III Table -->
+
+                <div id="s3-grade3" class="tab-content2" data-grade="grade3">
+                    <div>
+
+                <ul class="fee-detail">
+                    <li>Fee Details</li>
+                    <li>Fee Amount</li>
+                    <li>Concession %</li>
+                    <li>Concession Amount</li>
+                    <li>Final Fee Amount</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Admission Fee</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="10" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="700" class="form-control int"></li>
+                    <li>₹ 6300</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Notebook & Supplies Fee</li>
+                    <li>₹ 18000</li>
+                    <li class="percent-wrap"><input type="text" value="10" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="1800" class="form-control int"></li>
+                    <li>₹ 16200</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee 1</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 7000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  2</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="5" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="350" class="form-control int"></li>
+                    <li>₹ 6650</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start">Term Fee  3</li>
+                    <li>₹ 7000</li>
+                    <li class="percent-wrap"><input type="text" value="NA" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="0" class="form-control int"></li>
+                    <li>₹ 7000</li>
+                </ul>
+
+                <ul class="fee-detail-1">
+                    <li class="text-start"></li>
+                    <li></li>
+                    <li class="percent-wrap"><input type="text" value="" class="form-control int"></li>
+                    <li class="percent-wrap-1"><input type="text" value="" class="form-control int"></li>
+                    <li></li>
+                </ul>
+
+
+                <ul class="fee-detail-2">
+                    <li>Total Amount</li>
+                    <li>Rs. 43,150</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+        </div>
+        </div>
+    </div>
+       
+</body>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
